@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varun Pandey — Full Stack Developer & Software Engineer</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Caveat:wght@400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+  <!-- Lenis smooth momentum scrolling -->
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
+</head>
+<body>
+
+  <!-- Minimal Loader -->
+  <div id="loader" class="loader-container">
+    <div class="loader-content">
+      <div class="loader-brand">
+        <span class="loader-dot"></span>
+        <span class="loader-name">VARUN PANDEY</span>
+      </div>
+      <div class="loader-bar-bg">
+        <div id="loader-fill" class="loader-bar-fill"></div>
+      </div>
+      <span id="loader-text" class="loader-text">0%</span>
+    </div>
+  </div>
+
+  <!-- Background Canvas for Smooth Scroll-based Video Animation -->
+  <div class="canvas-container">
+    <canvas id="animation-canvas"></canvas>
+    <div class="canvas-overlay"></div>
+  </div>
+
+  <!-- Main Scrollable Content -->
+  <div class="content-wrapper">
+
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+      <div class="nav-left">
+        <span class="role-tag">FULL STACK DEVELOPER</span>
+        <span class="role-sub">SOFTWARE DEVELOPER &bull; CSE UNDERGRADUATE</span>
+      </div>
+      <div class="nav-right">
+        <div class="availability-badge">
+          <span>AVAILABLE FOR ROLES &bull; 2026</span>
+          <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <!-- Massive Background Typography -->
+      <div class="hero-bg-title">PORTFOLIO</div>
+
+      <div class="hero-grid">
+        <!-- Hero Left Column -->
+        <div class="hero-left">
+          <div class="script-greeting">Hello, I'm</div>
+          <h1 class="hero-name">VARUN<br>PANDEY</h1>
+          <div class="hero-subtitle">FULL STACK DEVELOPER &bull; COMPUTER SCIENCE STUDENT</div>
+          <p class="hero-bio">
+            Computer Science Engineering undergraduate at Atria Institute of Technology, building scalable web applications, robust backend systems, and AI-powered digital experiences with React.js, Node.js, Express, and MongoDB.
+          </p>
+          <div class="worldwide-tag">
+            <svg class="globe-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20"/>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+            <span>BENGALURU, KARNATAKA, INDIA</span>
+          </div>
+        </div>
+
+        <!-- Hero Center Window (Frame for Canvas 3D Model) -->
+        <div class="hero-center-spacer"></div>
+
+        <!-- Hero Right Column -->
+        <div class="hero-right">
+          <!-- Floating Quote Pill -->
+          <div class="hero-quote-box">
+            <svg class="sparkle-icon-small" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+            </svg>
+            <p>Crafting scalable full-stack code & AI-driven digital systems.</p>
+          </div>
+
+          <!-- Hero Metrics -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number">4<span>+</span></div>
+              <div class="stat-label">PRODUCTION<br>PROJECTS</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">8<span>+</span></div>
+              <div class="stat-label">TECH STACKS<br>& FRAMEWORKS</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">4<span>+</span></div>
+              <div class="stat-label">INDUSTRY<br>CERTIFICATIONS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="projects-section" id="projects">
+      <div class="section-header">
+        <h2 class="section-title">FEATURED PROJECTS</h2>
+        <a href="https://linkedin.com/in/varun-pandey-0208a4435" target="_blank" rel="noopener noreferrer" class="view-all-link">
+          <span>VIEW ALL WORK</span>
+          <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 01: StudentPulse -->
+        <article class="project-card">
+          <div class="project-mockup project-mockup-1">
+            <div class="mockup-header">
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+            </div>
+            <div class="mockup-body ai-theme">
+              <div class="mockup-nav">
+                <span class="mockup-brand">STUDENTPULSE</span>
+                <span class="mockup-links">REACT &bull; NODE &bull; ML</span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-badge">AI ANALYTICS ENGINE</div>
+                <h3 class="mockup-title">StudentPulse<br><span>AI Predictor</span></h3>
+                <p class="mockup-sub">PREDICT & ANALYZE ACADEMIC TRENDS</p>
+                <div class="tech-graphic pulse-graphic">
+                  <svg viewBox="0 0 180 90" class="pulse-svg" fill="none">
+                    <path d="M10 50 L40 50 L60 20 L80 75 L100 35 L120 50 L170 50" stroke="#e52535" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="80" cy="75" r="4" fill="#ff3344"/>
+                    <circle cx="100" cy="35" r="4" fill="#ffffff"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-num">01</div>
+            <div class="project-details">
+              <h3 class="project-name">STUDENTPULSE</h3>
+              <p class="project-category">AI-POWERED PERFORMANCE PREDICTOR &bull; REACT / NODE.JS</p>
+            </div>
+            <div class="project-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02: College Chatbot -->
+        <article class="project-card">
+          <div class="project-mockup project-mockup-2">
+            <div class="mockup-header light-header">
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+            </div>
+            <div class="mockup-body chatbot-theme">
+              <div class="mockup-nav light-nav">
+                <span class="mockup-brand dark-brand">CAMPUS AI</span>
+                <span class="mockup-links dark-links">REACT &bull; VITE &bull; NLP</span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-badge dark-badge">CONVERSATIONAL UI</div>
+                <h3 class="mockup-title dark-title">College<br>Chatbot<br>Assistant</h3>
+                <div class="chat-bubble-graphic">
+                  <div class="chat-bubble user-bubble">"Tell me exam schedule..."</div>
+                  <div class="chat-bubble bot-bubble">"Semester finals start Dec 15th."</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-num">02</div>
+            <div class="project-details">
+              <h3 class="project-name">COLLEGE CHATBOT</h3>
+              <p class="project-category">AI CONVERSATIONAL INTERFACE &bull; REACT.JS & VITE</p>
+            </div>
+            <div class="project-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 03: Full-Stack Auth System -->
+        <article class="project-card">
+          <div class="project-mockup project-mockup-3">
+            <div class="mockup-header">
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+            </div>
+            <div class="mockup-body auth-theme">
+              <div class="mockup-nav">
+                <span class="mockup-brand">MERN AUTH</span>
+                <span class="mockup-links">JWT &bull; BCRYPT &bull; MONGODB</span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-badge">ENTERPRISE SECURITY</div>
+                <h3 class="mockup-title red-accent-title">Full-Stack<br>AuthShield<br>System</h3>
+                <p class="mockup-sub">SECURE USER AUTHENTICATION & ACCESS</p>
+                <div class="shield-graphic">
+                  <svg viewBox="0 0 100 100" class="shield-svg" fill="none">
+                    <path d="M50 15 L80 28 V52 C80 72 50 88 50 88 C50 88 20 72 20 52 V28 Z" stroke="#e52535" stroke-width="3" fill="rgba(229,37,53,0.15)"/>
+                    <circle cx="50" cy="46" r="6" fill="#ffffff"/>
+                    <path d="M50 52 V62" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-num">03</div>
+            <div class="project-details">
+              <h3 class="project-name">AUTH SYSTEM</h3>
+              <p class="project-category">SECURE USER MANAGEMENT &bull; MERN STACK</p>
+            </div>
+            <div class="project-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 04: FitTrack -->
+        <article class="project-card">
+          <div class="project-mockup project-mockup-4">
+            <div class="mockup-header">
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+              <div class="mockup-dot"></div>
+            </div>
+            <div class="mockup-body java-theme">
+              <div class="mockup-nav">
+                <span class="mockup-brand">FITTRACK CP-086</span>
+                <span class="mockup-links">JAVA &bull; OOP &bull; MODULAR</span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-badge">MEMBERSHIP & ACCESS</div>
+                <h3 class="mockup-title">FitTrack<br><span>Gym System</span></h3>
+                <p class="mockup-sub">OOP-DRIVEN ACCESS ARCHITECTURE</p>
+                <div class="dumbbell-graphic">
+                  <svg viewBox="0 0 120 70" class="dumbbell-svg" fill="none">
+                    <rect x="15" y="15" width="12" height="40" rx="3" fill="#e52535"/>
+                    <rect x="27" y="22" width="8" height="26" rx="2" fill="#888888"/>
+                    <rect x="35" y="31" width="50" height="8" rx="2" fill="#ffffff"/>
+                    <rect x="85" y="22" width="8" height="26" rx="2" fill="#888888"/>
+                    <rect x="93" y="15" width="12" height="40" rx="3" fill="#e52535"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-num">04</div>
+            <div class="project-details">
+              <h3 class="project-name">FITTRACK (CP-086)</h3>
+              <p class="project-category">MEMBERSHIP & ACCESS SYSTEM &bull; JAVA OOP</p>
+            </div>
+            <div class="project-arrow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education & Experience / Skills & Certifications / Philosophy Section -->
+    <section class="overview-section" id="overview">
+      <div class="overview-grid">
+
+        <!-- Column 1: Experience & Education -->
+        <div class="overview-col education-col">
+          <h2 class="col-main-title">EXPERIENCE & EDUCATION</h2>
+
+          <div class="sub-block">
+            <h3 class="sub-block-title">EXPERIENCE</h3>
+            
+            <div class="edu-item">
+              <div class="edu-info">
+                <h4 class="edu-degree">Full Stack Engineer</h4>
+                <p class="edu-school">Rotaract Club of Atria IT &bull; Bengaluru</p>
+              </div>
+              <div class="edu-date">Nov 2025 &mdash; Jan 2026</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-info">
+                <h4 class="edu-degree">Data Analytics Job Simulation</h4>
+                <p class="edu-school">Deloitte (Forage)</p>
+              </div>
+              <div class="edu-date">Sep 2026</div>
+            </div>
+          </div>
+
+          <div class="sub-block">
+            <h3 class="sub-block-title">EDUCATION</h3>
+            
+            <div class="edu-item">
+              <div class="edu-info">
+                <h4 class="edu-degree">B.E. – Computer Science & Engineering</h4>
+                <p class="edu-school">Atria Institute of Technology, Bengaluru</p>
+              </div>
+              <div class="edu-date">2024 &mdash; Present</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-info">
+                <h4 class="edu-degree">Class XII – PCMC</h4>
+                <p class="edu-school">Kendriya Vidyalaya</p>
+              </div>
+              <div class="edu-date">2022 &mdash; 2024</div>
+            </div>
+
+            <div class="edu-item">
+              <div class="edu-info">
+                <h4 class="edu-degree">Class X</h4>
+                <p class="edu-school">Kendriya Vidyalaya</p>
+              </div>
+              <div class="edu-date">2022</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Technical Skills & Certifications -->
+        <div class="overview-col skills-cert-col">
+          <h2 class="col-main-title">SKILLS & CERTIFICATIONS</h2>
+
+          <div class="sub-block">
+            <h3 class="sub-block-title">TECHNICAL STACK</h3>
+            <div class="skills-wrap">
+              <span class="skill-pill highlight-pill">REACT.JS</span>
+              <span class="skill-pill highlight-pill">NODE.JS</span>
+              <span class="skill-pill highlight-pill">EXPRESS.JS</span>
+              <span class="skill-pill highlight-pill">MONGODB</span>
+              <span class="skill-pill">JAVASCRIPT</span>
+              <span class="skill-pill">PYTHON</span>
+              <span class="skill-pill">JAVA</span>
+              <span class="skill-pill">C</span>
+              <span class="skill-pill">HTML5 / CSS3</span>
+              <span class="skill-pill">VITE</span>
+              <span class="skill-pill">REST APIS</span>
+              <span class="skill-pill">DBMS</span>
+              <span class="skill-pill">GIT & GITHUB</span>
+              <span class="skill-pill">VS CODE</span>
+              <span class="skill-pill">NETWORKING</span>
+              <span class="skill-pill">ML FUNDAMENTALS</span>
+            </div>
+          </div>
+
+          <div class="sub-block">
+            <h3 class="sub-block-title">CERTIFICATIONS</h3>
+            <div class="cert-list">
+              <div class="cert-item">
+                <div class="cert-badge">AI</div>
+                <div class="cert-details">
+                  <div class="cert-name">AI Bootcamp (Tools & Claude Workshop)</div>
+                  <div class="cert-org">Be10x &bull; Sep 2026</div>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge">PY</div>
+                <div class="cert-details">
+                  <div class="cert-name">Python Foundation</div>
+                  <div class="cert-org">Be10x</div>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge">AI</div>
+                <div class="cert-details">
+                  <div class="cert-name">Strategic Planning in AI</div>
+                  <div class="cert-org">HP LIFE &bull; Oct 2026</div>
+                </div>
+              </div>
+
+              <div class="cert-item">
+                <div class="cert-badge">NET</div>
+                <div class="cert-details">
+                  <div class="cert-name">Cisco Networking Basics</div>
+                  <div class="cert-org">Cisco Networking Academy &bull; Oct 2026</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 3: Philosophy & Soft Skills -->
+        <div class="overview-col quote-card-col">
+          <div class="quote-card">
+            <div class="quote-symbol">“</div>
+            <p class="quote-text">Passionate about building scalable applications, solving real-world challenges, and engineering systems that make a lasting impact.</p>
+            
+            <div class="soft-skills-cluster">
+              <span class="soft-pill">Problem Solving</span>
+              <span class="soft-pill">Teamwork</span>
+              <span class="soft-pill">Communication</span>
+              <span class="soft-pill">Time Management</span>
+              <span class="soft-pill">Adaptability</span>
+            </div>
+
+            <div class="signature-wrap">
+              <span class="signature-name">Varun</span>
+            </div>
+
+            <div class="quote-footer">
+              <span class="quote-cta">LET'S BUILD SOMETHING GREAT TOGETHER.</span>
+              <svg class="sparkle-icon-red" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Let's Work Together (Contact) Section -->
+    <section class="contact-section" id="contact">
+      <div class="contact-grid">
+        <!-- Contact Left Column -->
+        <div class="contact-left">
+          <h2 class="contact-heading">
+            LET'S WORK<br>TOGETHER
+            <svg class="sparkle-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/>
+            </svg>
+          </h2>
+          <p class="contact-desc">
+            I'm currently seeking Software Development and Full Stack Engineering internships and opportunities. Let's connect and build scalable applications together.
+          </p>
+          <a href="https://linkedin.com/in/varun-pandey-0208a4435" target="_blank" rel="noopener noreferrer" class="freelance-btn">
+            <div class="btn-arrow-circle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </div>
+            <span>CONNECT ON LINKEDIN</span>
+          </a>
+        </div>
+
+        <!-- Contact Right Column -->
+        <div class="contact-right">
+          <!-- Contact Channels List -->
+          <div class="contact-channels">
+            <a href="mailto:pandeyvarun2006@gmail.com" class="channel-item">
+              <div class="channel-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <span class="channel-text">pandeyvarun2006@gmail.com</span>
+            </a>
+
+            <a href="mailto:varunpandey4518@gmail.com" class="channel-item">
+              <div class="channel-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <span class="channel-text">varunpandey4518@gmail.com</span>
+            </a>
+
+            <a href="https://linkedin.com/in/varun-pandey-0208a4435" target="_blank" rel="noopener noreferrer" class="channel-item">
+              <div class="channel-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </div>
+              <span class="channel-text">linkedin.com/in/varun-pandey-0208a4435</span>
+            </a>
+
+            <div class="channel-item non-link">
+              <div class="channel-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <span class="channel-text">Bengaluru, Karnataka, India &bull; English, Hindi</span>
+            </div>
+          </div>
+
+          <!-- Studio Laptop Workspace Visual -->
+          <div class="workspace-visual">
+            <div class="laptop-mockup">
+              <div class="laptop-screen">
+                <div class="screen-glow"></div>
+                <div class="screen-brand">
+                  <span>VARUN</span><br>
+                  <span>PANDEY</span><br>
+                  <span class="red-word">FULL STACK</span><br>
+                  <span>DEVELOPER</span>
+                </div>
+                <div class="code-lines">
+                  <span class="code-line w-80"></span>
+                  <span class="code-line w-60"></span>
+                  <span class="code-line w-90"></span>
+                </div>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+            <!-- Ceramic Coffee Mug with 'V' monogram -->
+            <div class="coffee-mug">
+              <span class="mug-monogram">V</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Clean Footer -->
+    <footer class="site-footer">
+      <div class="footer-copy">&copy; 2026 Varun Pandey. All Rights Reserved.</div>
+      <div class="footer-back-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        <span>BACK TO TOP</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

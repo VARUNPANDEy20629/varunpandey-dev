@@ -1,0 +1,12 @@
+# Large archive file (exceeds GitHub's 100MB file limit; frames are extracted in /frames)
+video_frames_24fps_original_quality.zip
+
+# Dependencies & logs
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db

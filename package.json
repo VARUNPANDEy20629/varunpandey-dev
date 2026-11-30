@@ -1,0 +1,16 @@
+{
+  "name": "animated-portfolio",
+  "version": "1.0.0",
+  "description": "Smooth scroll-based frame animation for portfolio",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "canvas",
+    "animation",
+    "scroll",
+    "portfolio"
+  ],
+  "author": "",
+  "license": "ISC"
+}
