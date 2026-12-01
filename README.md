@@ -211,7 +211,6 @@ varunpandey-dev/
 ```
 
 ---
-
 ## 📬 Contact & Connect
 
 I am actively open to **Software Developer roles, Full Stack Engineering opportunities, and technical collaborations**.
